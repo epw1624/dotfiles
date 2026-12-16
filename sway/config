@@ -9,3 +9,6 @@ include /etc/sway/config
 output DP-2 pos 0 0
 output eDP-1 pos 1920 0
 
+# Knight's Radiant background image
+output * bg ~/.config/sway/desktop.jpg fill #1e1e2e
+
