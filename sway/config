@@ -1,0 +1,11 @@
+# Set default terminal emulator to ghostty
+# This needs to come before importing the default config
+# for the $mod+Return binding to work correctly
+set $term ghostty
+
+include /etc/sway/config
+
+# Put external monitor on the left
+output DP-2 pos 0 0
+output eDP-1 pos 1920 0
+
