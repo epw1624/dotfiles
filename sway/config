@@ -1,14 +1,30 @@
-# Set default terminal emulator to ghostty
-# This needs to come before importing the default config
-# for the $mod+Return binding to work correctly
-set $term ghostty
-
 include /etc/sway/config
 
+### Peripheral settings ###
 # Put external monitor on the left
-output DP-2 pos 0 0
-output eDP-1 pos 1920 0
+output "Samsung Electric Company S24F350 H4ZH600732" position 0 0
+output eDP-1 position 1920 0
 
-# Knight's Radiant background image
-output * bg ~/.config/sway/desktop.jpg fill #1e1e2e
+# Switch scroll direction of trackpad
+input type:touchpad {
+    natural_scroll enabled
+}
+
+# Desktop background image in this repository or catppuccin default colour
+# Current background by Mikhael Gustafsson, found on r/wallpapers
+output * bg ~/.config/sway/desktop.png fill #1e1e2e
+
+# Set default terminal emulator to ghostty
+set $term ghostty
+unbindsym $mod+Return
+bindsym $mod+Return exec $term
+
+# Set default bar to waybar
+bar {
+    swaybar_command waybar
+}
+
+# Set pavucontrol window to floating
+for_window [app_id="pavucontrol"] floating enable
+
 
