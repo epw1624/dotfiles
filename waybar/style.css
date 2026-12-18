@@ -1,0 +1,95 @@
+@import "mocha.css";
+
+* {
+    font-family: monospace;
+    font-size: 13px;
+    font-weight: bold;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    border-bottom: 2px solid #313244;
+}
+
+#workspaces button {
+    padding: 0 8px;
+    color: #a6adc8;
+    background-color: transparent;
+    border-radius: 0;
+}
+
+#workspaces button:hover {
+    background-color: #313244;
+    color: #cdd6f4;
+}
+
+#workspaces button.focused {
+    background-color: #cba6f7;
+    color: #1e1e2e;
+}
+
+#workspaces button.urgent {
+    background-color: #f38ba8;
+    color: #1e1e2e;
+}
+
+#mode {
+    background-color: #fab387;
+    color: #1e1e2e;
+    padding: 0 10px;
+}
+
+#window {
+    color: #bac2de;
+    padding: 0 8px;
+}
+
+#clock,
+#pulseaudio,
+#network,
+#battery,
+#tray {
+    padding: 0 10px;
+    margin: 3px 0;
+    border-radius: 6px;
+    background-color: #313244;
+}
+
+#clock {
+    color: #89b4fa;
+}
+
+#pulseaudio {
+    color: #cba6f7;
+}
+
+#pulseaudio.muted {
+    color: #6c7086;
+}
+
+#network {
+    color: #94e2d5;
+}
+
+#network.disconnected {
+    color: #f38ba8;
+}
+
+#battery {
+    color: #a6e3a1;
+}
+
+#battery.warning:not(.charging) {
+    color: #f9e2af;
+}
+
+#battery.critical:not(.charging) {
+    background-color: #f38ba8;
+    color: #1e1e2e;
+}
+
+#tray {
+    margin-right: 6px;
+}
